@@ -1,0 +1,61 @@
+PYTHON DS ASSIGNMENT 2 — DATA VISUALIZATION
+==============================================
+
+PROJECT OVERVIEW
+----------------
+This project analyzes taxi trip data and uses Python visualization
+techniques to understand fare, distance, tips, payment methods,
+and borough-level trip patterns.
+
+DATASET
+-------
+- Source used in the notebook: Seaborn built-in "taxis" dataset
+- Original size: 6,433 rows × 14 columns
+- Rows after dropna(): 6,383
+- Duplicate records found: 0
+
+DATA CLEANING
+-------------
+1. Inspect the dataset with df.info()
+2. Generate statistics with df.describe()
+3. Check missing values with df.isnull().sum()
+4. Check missing-value percentages
+5. Check duplicate records
+6. Remove missing rows with df.dropna()
+
+VISUALIZATIONS
+--------------
+MATPLOTLIB / PANDAS
+- Line Chart: fare over pickup time
+- Bar Chart: total fare by pickup borough
+- Pie Chart: trip distribution by payment method
+- Histogram: distribution of distance
+- Box Plot: tip distribution by pickup borough
+
+SEABORN
+- Count Plot: trips by pickup borough
+- Scatter Plot: distance vs fare
+- Heatmap: correlation between numerical variables
+- Pair Plot: relationships among distance, fare, tip, and total
+- Violin Plot: fare distribution by payment method
+
+TOOLS
+-----
+Python
+Pandas
+Matplotlib
+Seaborn
+Google Colab / Jupyter Notebook
+
+FILES
+-----
+Python_DS_Assignment_2_Data_Visualization.ipynb
+taxis_sample.csv
+project_notes.txt
+README.md
+
+NOTE
+----
+taxis_sample.csv contains the five taxi records shown in the
+uploaded notebook. The complete dataset is loaded in the notebook
+through Seaborn.
